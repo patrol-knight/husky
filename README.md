@@ -20,7 +20,10 @@ To use the three-camera tower, build it with `./scripts/build.sh camera_tower`,
 then run `./launch.sh camera_tower:=true realsense:=false`. Both cameras publish
 the same image topic, so enable one at a time. Set the camera devices in
 `config/camera_combiner.yaml`. Changes to that file take effect on the next launch
-without rebuilding.
+without rebuilding. Set `focus_absolute` there to an integer from 1 to 1023;
+continuous autofocus is disabled for all three cameras. The configured
+`/dev/v4l/by-path/` entries track USB ports; update them if the cameras move to
+different ports.
 
 | Argument       | Default | Description |
 | -------------- | ------- | ----------- |

@@ -1,12 +1,13 @@
 three_camera_combiner:
   ros__parameters:
     camera_devices:
-      - "/dev/video10"
-      - "/dev/video14"
-      - "/dev/video6"
-    capture_width: 320
-    capture_height: 240
+      - "/dev/v4l/by-path/platform-3610000.usb-usb-0:2.4.4.4:1.0-video-index0"
+      - "/dev/v4l/by-path/platform-3610000.usb-usb-0:2.4.4.1:1.0-video-index0"
+      - "/dev/v4l/by-path/platform-3610000.usb-usb-0:2.4.4.2:1.0-video-index0"
+    capture_width: 400
+    capture_height: 300
     capture_fps: 15
+    focus_absolute: 200
     publish_fps: 15
     output_topic: "/device/camera/front/image_raw"
     output_encoding: "bgr8"
